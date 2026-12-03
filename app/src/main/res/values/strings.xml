@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">ChimeRandomizer</string>
+
+    <string name="section_permissions">Permessi</string>
+    <string name="perm_audio">Accesso ai file audio</string>
+    <string name="perm_listener">Accesso alle notifiche</string>
+    <string name="perm_settings">Modifica delle impostazioni di sistema</string>
+    <!-- Riga di un permesso: spunta o croce, poi il nome del permesso. -->
+    <string name="perm_granted">✓ %1$s</string>
+    <string name="perm_missing">✗ %1$s</string>
+    <string name="grant">Concedi</string>
+
+    <string name="section_sounds">Suoni</string>
+    <plurals name="folder_sounds">
+        <item quantity="one">Cartella %1$s: %2$d suono</item>
+        <item quantity="other">Cartella %1$s: %2$d suoni</item>
+    </plurals>
+    <string name="folder_no_permission">Cartella %1$s: serve l\'accesso ai file audio</string>
+    <string name="enable_switch">Suoni casuali</string>
+    <string name="current_sound">Suono attuale: %1$s</string>
+    <string name="current_sound_none">Suono attuale: quello scelto nelle Impostazioni</string>
+    <string name="play_random">Ascolta un suono a caso</string>
+    <string name="rotate_now">Cambia adesso</string>
+
+    <!-- Messaggi mostrati sotto i pulsanti dopo un'azione. -->
+    <string name="msg_enabled">Accesi: dopo ogni notifica il suono cambia.</string>
+    <string name="msg_disabled">Spenti: è tornato il suono di prima.</string>
+    <string name="msg_restore_failed">Spenti, ma Android non ha accettato il suono di prima: sceglilo a mano dalle Impostazioni.</string>
+    <string name="msg_rotated">Suono cambiato.</string>
+    <string name="msg_no_permission">Manca un permesso: concedilo qui sopra.</string>
+    <string name="msg_empty_folder">Nella cartella non c\'è nessun suono.</string>
+    <string name="msg_rejected">Android non ha accettato il suono scelto: il suono attuale non è cambiato.</string>
+    <string name="msg_manual_change">Si sono spenti da soli: hai scelto un suono dalle Impostazioni, e la tua scelta è stata rispettata.</string>
+    <string name="msg_not_enabled">I suoni casuali sono spenti.</string>
+    <string name="msg_playing">In riproduzione: %1$s</string>
+    <string name="msg_playing_silent">In riproduzione: %1$s. Il telefono è in silenzioso o in vibrazione, quindi non si sente.</string>
+    <string name="msg_play_error">Impossibile riprodurre %1$s.</string>
+</resources>
